@@ -104,6 +104,30 @@ section {
   font-weight: 500;
 }
 
+.facts > li + li { margin-top: 1.5rem; }
+
+.fact-meta {
+  display: block;
+  margin-bottom: 0.375rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.fact-subhead {
+  display: block;
+  margin-top: 0.875rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.bullets {
+  margin: 0.25rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--muted);
+}
+
+.bullets li + li { margin-top: 0.25rem; }
+
 .fact-desc,
 .plain {
   display: block;
